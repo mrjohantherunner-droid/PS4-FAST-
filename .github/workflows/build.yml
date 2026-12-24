@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Descompactar o projeto
-        run:  unzip -q -o .github/workflows/fast-ps4-android.zip -d project
+        run:  unzip -q -o fast-ps4-android.zip -d project
 
       - uses: actions/setup-java@v4
         with:
